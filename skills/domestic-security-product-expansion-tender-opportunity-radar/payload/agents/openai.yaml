@@ -1,0 +1,19 @@
+display_name: "国产化安全产品扩容招投标商机雷达"
+display_name_en: "Domestic Security Product Expansion Opportunity Radar"
+short_description: "发现国产化（信创）安全产品扩容商机，核验适配要求、扩容规格与授权数量"
+description: "查询国产化（信创）安全产品扩容方向的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖国产化防火墙、入侵检测与防御、安全网关与网闸、堡垒机与运维审计、日志审计、数据库审计、漏洞扫描、终端与主机安全、安全管理平台、安全资源池等产品的节点与集群扩容、授权与许可扩容、容量与性能扩容、板卡与接口模块扩容，以及信创安全平台扩容改造与配套实施。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。国产处理器架构与国产操作系统适配要求、扩容规格与容量、授权与许可数量、兼容性与迁移要求、实施与验收、金额口径一律以公告原文为准，不预设产品品牌、型号、技术路线与数量，不代为扩容实施。"
+default_prompt: "使用 $domestic-security-product-expansion-tender-opportunity-radar 查找国产化安全产品扩容商机，并依据公告核验国产处理器与操作系统适配要求、扩容规格与授权数量。"
+examples_zh:
+  - "查全国近30天国产化安全产品扩容的招标公告，先看第1页。"
+  - "核验这份招标是否写明国产处理器与国产操作系统适配要求、扩容规格与授权数量。"
+  - "分析近6个月信创安全设备扩容公告的地区分布，区分产品与授权扩容、扩容改造实施、配套服务，说明样本范围与限制。"
+examples_en:
+  - "Find domestic security product expansion tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states domestic CPU and OS compatibility requirements, expansion specifications, and licence quantities."
+  - "Analyze the regional distribution of Xinchuang security device expansion notices over the last six months, separating product and licence expansion, expansion works, and support services, and state the sample limits."
+interface:
+  display_name: "国产化安全产品扩容招投标商机雷达"
+  short_description: "发现国产化（信创）安全产品扩容商机，核验适配要求、扩容规格与授权数量"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $domestic-security-product-expansion-tender-opportunity-radar 查找并核验国产化安全产品扩容商机。"
